@@ -1,0 +1,55 @@
+/* ================= Skeleton ================= */
+.ProductDetailsSkeleton{
+  background: linear-gradient(
+    90deg,
+    #e0e0e0 25%,
+    #f5f5f5 37%,
+    #e0e0e0 63%
+  );
+  background-size: 400% 100%;
+  animation: skeleton-loading 1.4s ease infinite;
+  border-radius: 8px;
+}
+
+/* Sizes */
+.details-skeleton-image {
+  width: 100%;
+  height: 320px;
+}
+
+.details-skeleton-title {
+  width: 70%;
+  height: 28px;
+  margin-bottom: 16px;
+}
+
+.details-skeleton-text {
+  width: 100%;
+  height: 16px;
+  margin-bottom: 10px;
+}
+
+.details-skeleton-text.short {
+  width: 60%;
+}
+
+.details-skeleton-price {
+  width: 120px;
+  height: 24px;
+  margin-top: 20px;
+}
+
+.details-skeleton-qty {
+  width: 160px;
+  height: 18px;
+  margin-top: 16px;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}

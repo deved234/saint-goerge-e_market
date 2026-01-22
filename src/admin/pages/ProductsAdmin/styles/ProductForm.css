@@ -1,0 +1,286 @@
+/* ===== MODAL OVERLAY ===== */
+.products-form-wrapper {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.products-modal-content{
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  animation: scaleIn 0.3s ease;
+}
+/* ===== TITLE ===== */
+.products-modal-content h3 {
+ margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  animation: shimmer 3s ease-in-out infinite;
+}
+/* ===== FORM CONTAINER ===== */
+.products-form {
+  width: 100%;
+  max-width: 700px;
+  max-height: 70vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: fadeIn 0.25s ease-in-out;
+}
+.products-form::-webkit-scrollbar {
+  width: 6px;
+}
+
+.products-form::-webkit-scrollbar-thumb {
+ background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  border-radius: 10px;
+}
+
+/* ===== INPUTS & TEXTAREA ===== */
+.produts-input,
+.products-form textarea,
+.products-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid  #d84f57;
+  font-size: 14px;
+  outline: none;
+  transition: 0.25s ease;
+  background-color: #fff;
+  color: #d84f57;
+
+}
+.products-time{
+    background: #683737 !important;
+    color: #fff !important;
+}
+
+
+.products-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.produts-input:focus,
+.products-form textarea:focus,
+.products-form select:focus {
+   border-color: #d84f57;
+  box-shadow: 0 0 0 2px rgb(216, 79, 87);
+}
+
+/* ===== CHECKBOXES ===== */
+.choose {
+  display: flex;
+  align-items: center;
+ 
+}
+.choose label {
+  display: flex;
+  align-items: center;
+ font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #ad1a1a;
+  padding-inline-start: 1rem;
+  margin-inline-end:2rem ;
+}
+
+/* ===== FILE INPUT ===== */
+.products-form input[type="file"] {
+  padding: 6px;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.Product-form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.Product-form-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* SAVE BUTTON */
+.Product-form-actions button:first-child,
+.Product-form-actions button:last-child  {
+ background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  color: #fff;
+}
+
+/* SAVE */
+.Product-form-actions button:first-child:hover {
+  background: #16a34a;
+ 
+}
+
+/* CANCEL */
+.Product-form-actions button:last-child:hover {
+  background: #dc2626;
+ 
+}
+
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+/* =====================
+   1024px (Tablet)
+===================== */
+@media (max-width: 1024px) {
+  .products-modal-content{
+ max-width: 600px;
+    padding: 20px;
+    border-radius: 16px;
+}
+  .products-form{
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 16px;
+     max-height: 65vh;
+  }
+
+  .products-form h3  {
+    font-size: 20px;
+  }
+
+  
+}
+
+/* =====================
+   991px
+===================== */
+@media (max-width: 991px) {
+  .products-modal-content,
+  .products-form {
+    max-width: 560px;
+  }
+.produts-input,
+.products-form textarea,
+.products-form select {
+    padding: 11px 13px;
+    font-size: 13.5px;
+  }
+
+  .choose label {
+    font-size: 13.5px;
+  }
+}
+
+/* =====================
+   767px (Mobile)
+===================== */
+@media (max-width: 767px) {
+  .products-form-wrapper  {
+    padding: 16px;
+  }
+
+  .products-modal-content,
+  .products-form{
+    width: 100%;
+    max-width: 100%;
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .products-form h3  {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .Product-form-actions button  {
+    padding: 9px;
+    font-size: 13px;
+  }
+}
+
+/* =====================
+   435px
+===================== */
+@media (max-width: 435px) {
+  .products-modal-content,
+  .products-form {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .products-form h3  {
+    font-size: 15px;
+  }
+
+  .produts-input,
+.products-form textarea,
+.products-form select  {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .choose label {
+    font-size: 13px;
+  }
+}
+
+/* =====================
+   374px (Small Phones)
+===================== */
+@media (max-width: 374px) {
+  .products-modal-content,
+  .products-form {
+    padding: 14px;
+  }
+
+  .products-form h3  {
+    font-size: 14px;
+  }
+
+
+  .produts-input,
+.products-form textarea,
+.products-form select  {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .Product-form-actions button  {
+    padding: 6px;
+    font-size: 13px;
+  }
+}

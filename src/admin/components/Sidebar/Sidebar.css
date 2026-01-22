@@ -1,0 +1,170 @@
+/* =====================
+   SIDEBAR BASE (DESKTOP)
+===================== */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  padding: 20px 14px;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  transition: transform 0.3s ease, width 0.3s ease;
+}
+
+/* =====================
+   LINKS
+===================== */
+.sidebar a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 11px 14px;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.sidebar a:hover {
+  background-color: rgba(255,255,255,0.15);
+}
+
+.sidebar a.active {
+  background: linear-gradient(135deg, #b42730 0%, #be2626 100%);
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.Sidebar-lang-btn,
+.logout-btn {
+  font-size: 14px;
+  padding: 9px;
+  border-radius: 8px;
+}
+
+.Sidebar-lang-btn {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.logout-btn {
+  margin-top: auto;
+  background: #e53935;
+  color: #fff;
+  border: none;
+}
+
+/* =====================
+   CLOSE BTN
+===================== */
+.close-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+/* =====================
+   RTL / LTR
+===================== */
+.sidebar.rtl-admin {
+  direction: rtl;
+  text-align: right;
+  left: auto;
+  right: 0;
+}
+
+.sidebar.ltr-admin {
+  direction: ltr;
+  text-align: left;
+}
+
+/* =====================
+   TABLET (≤ 1024px)
+===================== */
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 210px;
+    padding: 16px 12px;
+    transform: translateX(-100%);
+  }
+
+  .sidebar.rtl-admin {
+    transform: translateX(100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar a {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .close-btn {
+    display: block;
+    align-self: flex-end;
+  }
+}
+
+/* =====================
+   MOBILE (≤ 767px)
+===================== */
+@media (max-width: 767px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .sidebar a {
+    font-size: 13.5px;
+    padding: 9px 10px;
+  }
+
+  .Sidebar-lang-btn,
+  .logout-btn {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+
+/* =====================
+   SMALL MOBILE (≤ 435px)
+===================== */
+@media (max-width: 435px) {
+  .sidebar {
+    width: 185px;
+  }
+
+  .sidebar a {
+    font-size: 13px;
+  }
+}
+
+/* =====================
+   EXTRA SMALL (≤ 374px)
+===================== */
+@media (max-width: 374px) {
+  .sidebar {
+    width: 170px;
+    padding: 14px 10px;
+  }
+
+  .sidebar a {
+    font-size: 12.5px;
+    padding: 8px 10px;
+  }
+}

@@ -1,0 +1,270 @@
+/* OVERLAY */
+.hero-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MODAL */
+.hero-modal-content {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+  animation: scaleIn 0.3s ease;
+}
+
+/* DIRECTION */
+.hero-modal-content.rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.hero-modal-content.ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+/* TITLE */
+.hero-modal-content h3 {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* SCROLLABLE FORM */
+.hero-form-scroll {
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-inline: 4px;
+
+}
+
+/* SCROLLBAR */
+.hero-form-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.hero-form-scroll::-webkit-scrollbar-thumb {
+ background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  border-radius: 10px;
+}
+
+/* LABELS */
+.hero-modal-content label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #ad1a1a;
+}
+
+/* INPUTS */
+.hero-modal-content input,
+.hero-modal-content textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid  #d84f57;
+  font-size: 14px;
+  outline: none;
+  transition: 0.25s ease;
+  background-color: #fff;
+  color: #d84f57;
+
+}
+.advertisement-time {
+    background: #683737 !important;
+    color: #fff !important;
+}
+
+.hero-modal-content textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+.hero-modal-content input:focus,
+.hero-modal-content textarea:focus {
+  border-color: #d84f57;
+  box-shadow: 0 0 0 1px rgb(216, 79, 87);
+}
+
+/* ACTIONS */
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.hero-actions  button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-actions  button:first-child,
+.hero-actions  button:last-child  {
+ background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  color: #fff;
+}
+
+/* SAVE */
+.hero-actions  button:first-child:hover {
+  background: #16a34a;
+ 
+}
+
+/* CANCEL */
+.hero-actions  button:last-child:hover {
+  background: #dc2626;
+ 
+}
+
+/* ANIMATION */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =====================
+   1024px (Tablet)
+===================== */
+@media (max-width: 1024px) {
+  .hero-modal-content {
+    max-width: 600px;
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .hero-modal-content h3 {
+    font-size: 20px;
+  }
+
+  .hero-form-scroll {
+    max-height: 65vh;
+  }
+}
+
+/* =====================
+   991px
+===================== */
+@media (max-width: 991px) {
+  .hero-modal-content {
+    max-width: 560px;
+  }
+
+  .hero-modal-content input,
+  .hero-modal-content textarea {
+    padding: 11px 13px;
+    font-size: 13.5px;
+  }
+
+  .hero-modal-content label {
+    font-size: 13.5px;
+  }
+}
+
+/* =====================
+   767px (Mobile)
+===================== */
+@media (max-width: 767px) {
+  .hero-modal {
+    padding: 16px;
+  }
+
+  .hero-modal-content {
+    
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .hero-modal-content h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .hero-form-scroll {
+    max-height: 60vh;
+  }
+
+ 
+
+  .hero-actions  button {
+    font-size: 14px;
+    padding: 11px;
+  }
+}
+
+/* =====================
+   435px
+===================== */
+@media (max-width: 435px) {
+  .hero-modal-content {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .hero-modal-content h3 {
+    font-size: 15px;
+  }
+
+  .hero-modal-content input,
+  .hero-modal-content textarea {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .hero-modal-content label {
+    font-size: 13px;
+  }
+}
+
+/* =====================
+   374px (Small Phones)
+===================== */
+@media (max-width: 374px) {
+  .hero-modal-content {
+    padding: 14px;
+  }
+
+  .hero-modal-content h3 {
+    font-size: 14px;
+  }
+  .hero-modal-content label {
+  font-size: 12px;
+  font-weight: 600;
+
+}
+
+  .hero-modal-content input,
+  .hero-modal-content textarea {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .hero-actions  button {
+    padding: 10px;
+    font-size: 13px;
+  }
+}

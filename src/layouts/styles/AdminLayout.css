@@ -1,0 +1,266 @@
+/* =====================
+   BASE
+===================== */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+/* =====================
+   DIRECTION
+===================== */
+.admin-layout.ltr {
+  direction: ltr;
+}
+
+.admin-layout.rtl {
+  direction: rtl;
+}
+
+/* =====================
+   CONTENT
+===================== */
+.admin-content {
+  flex: 1;
+  padding: 24px;
+  transition: margin 0.3s ease;
+  margin-inline-start: 240px;
+}
+
+/* =====================
+   MOBILE MENU BUTTON
+===================== */
+.mobile-menu-btn {
+  display: none;
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 1200;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  color: #fff;
+  cursor: pointer;
+}
+
+.admin-layout.rtl .mobile-menu-btn {
+  left: auto;
+  right: 16px;
+}
+
+.mobile-menu-btn svg {
+  font-size: 22px;
+}
+
+/* =====================
+   OVERLAY
+===================== */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 998;
+}
+
+.admin-content-page {
+  padding: 2rem;
+  margin-top: 1rem;
+}
+.admin-page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #9e1414;
+}
+
+.admin-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px; 
+  margin-inline-end: 1rem;
+}
+
+.products-add-btn {
+   display: flex;
+  align-items: center;
+  gap: 5px;
+  background: linear-gradient(135deg, #d84f57 0%, #683737 100%);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.products-add-btn:hover {
+  background: #16a34a;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 1024px) {
+  .admin-content {
+    margin-inline-start: 0;
+    padding: 16px;
+  }
+
+
+
+  .admin-content-page {
+    padding: 1.25rem;
+    margin-top: 2.7rem;
+  }
+    .admin-page-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 44px;
+    padding: 0;
+  }
+      .products-add-btn {
+  gap: 4px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+}
+
+
+/* =====================
+   991px
+===================== */
+@media (max-width: 991px) {
+  .admin-content {
+    padding: 20px;
+    margin-top: 2.3rem;
+  }
+
+  .admin-content-page {
+    padding: 1.5rem;
+  }
+  .admin-page-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+   .mobile-menu-btn {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+  }
+      .products-add-btn {
+  gap: 4px;
+  padding: 6px 9px;
+  font-size: 14px;
+}
+}
+
+
+/* =====================
+   767px
+===================== */
+@media (max-width: 767px) {
+  .admin-content {
+    padding: 16px;
+  }
+
+  .admin-content-page {
+    padding: 1.25rem;
+    margin-top: 2.3rem;
+  }
+ 
+
+  .mobile-menu-btn {
+    width: 40px;
+    height: 36px;
+    padding: 0;
+  }
+     .products-add-btn {
+  gap: 4px;
+  padding: 6px 9px;
+  font-size: 14px;
+}
+.admin-page-header{
+  margin-inline-end: 0;
+}
+}
+
+/* =====================
+   435px
+===================== */
+@media (max-width: 435px) {
+  .admin-content {
+    padding: 12px;
+  }
+
+  .admin-content-page {
+    padding: 1rem;
+  }
+  .admin-page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .mobile-menu-btn {
+    top: 12px;
+    left: 12px;
+    width: 38px;
+    height: 32px;
+    padding: 0;
+  }
+
+  .admin-layout.rtl .mobile-menu-btn {
+    right: 12px;
+    left: auto;
+  }
+  .mobile-menu-btn svg {
+    font-size: 20px;
+  }
+    .products-add-btn {
+  gap: 4px;
+  padding: 4px 9px;
+  font-size: 12px;
+}
+}
+
+/* =====================
+   374px
+===================== */
+@media (max-width: 374px) {
+  .admin-content {
+    padding-inline-start: 10px;
+  }
+
+  .admin-content-page {
+    padding: 0.75rem;
+    margin-top: 2rem;
+  }
+  .admin-page-title {
+    font-size: 1.3rem;
+  }
+
+  .mobile-menu-btn {
+    width: 36px;
+    height: 30px;
+  }
+
+  .mobile-menu-btn svg {
+    font-size: 20px;
+  }
+  .products-add-btn {
+  gap: 4px;
+  padding: 4px 9px;
+  font-size: 10px;
+}
+}

@@ -1,0 +1,365 @@
+/* =====================
+   BASE (DESKTOP)
+===================== */
+.location-hours {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+/* Direction */
+.location-hours.left {
+  direction: ltr;
+  text-align: left;
+}
+
+.location-hours.right {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Title */
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #d84f57;
+}
+
+/* Location Card */
+.location-card {
+  padding: 2rem;
+  border: 1px solid #f3a3a3;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+/* Details */
+.location-details {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* Image */
+.location-image img {
+  width: 340px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Info */
+.location-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-inline-start: 2rem;
+  justify-content: center;
+}
+
+/* RTL padding fix */
+.location-hours.right .location-info {
+  padding-inline-start: 0;
+  padding-inline-end: 2rem;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 14px;
+  color: #333;
+  flex-wrap: wrap;
+}
+
+.info-row span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-row span p,
+.info-row a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.info-row strong {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.info-row a {
+  color: #d84f57;
+  text-decoration: none;
+}
+
+.info-row a:hover {
+  text-decoration: underline;
+}
+
+/* Icons */
+.icon-location {
+  font-size: 18px;
+  color: #d84f57;
+  margin: 0.5rem 0;
+}
+
+/* Hours Card */
+.hours-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Hour Row */
+.hour-row {
+  font-size: 16px;
+  color: #444;
+  margin-top: 8px;
+  padding-inline-start: 26px;
+}
+
+@media (max-width: 1200px) {
+  .location-hours {
+    max-width: 1080px;
+    padding: 0.8rem 0.9rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .location-hours {
+    max-width: 960px;
+    padding: 0.8rem 0.9rem;
+  }
+
+  .section-title {
+    font-size: 17px;
+  }
+
+  .location-card {
+    padding: 1.5rem;
+  }
+
+  .location-image img {
+    width: 300px;
+    height: 180px;
+  }
+  .location-info {
+    gap: 12px;
+    padding-inline-start: 1.5rem;
+  }
+
+  .info-row strong {
+    font-size: 16px;
+  }
+
+  .info-row span p,
+  .info-row a {
+    font-size: 15px;
+  }
+  .hour-row {
+    font-size: 15px;
+   
+  }
+
+  .icon-location {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .location-hours {
+    max-width: 720px;
+    padding: 0.7rem 0.8rem;
+  }
+  .section-title {
+    font-size: 15px;
+  }
+
+  .location-details {
+    gap: 15px;
+  }
+
+  .location-image img {
+    width: 260px;
+    height: 160px;
+  }
+
+  .location-info {
+    gap: 12px;
+    padding-inline-start: 1.5rem;
+  }
+
+  .info-row strong {
+    font-size: 14px;
+  }
+
+  .info-row span p,
+  .info-row a {
+    font-size: 14px;
+  }
+  .hour-row {
+    font-size: 14px;
+   
+  }
+
+  .icon-location {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-hours {
+    max-width: 440px;
+    padding: 0.6rem 0.7rem;
+  }
+
+  .location-card {
+    padding: 1rem;
+  }
+
+  .location-details {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .location-image img {
+    width: 100%;
+    height: 180px;
+  }
+
+  .location-info {
+    padding-inline-start: 0;
+    gap: 10px;
+  }
+
+  
+  .info-row strong {
+    font-size: 13px;
+  }
+  .hour-row {
+    font-size: 12px;
+   
+  }
+   .info-row span p,
+  .info-row a {
+    font-size: 12px;
+  }
+   .icon-location {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 425px) {
+  .location-hours {
+    max-width: 400px;
+    padding: 0.55rem 0.65rem;
+  }
+  .section-title {
+    font-size: 13.5px;
+  }
+
+  .info-row {
+    font-size: 12px;
+  }
+
+  .info-row strong {
+    font-size: 13px;
+  }
+  .hour-row {
+    font-size: 12px;
+   
+  }
+   .info-row span p,
+  .info-row a {
+    font-size: 12px;
+  }
+   .icon-location {
+    font-size: 13px;
+  }
+  .location-image img {
+    width: 260;
+    height: 160px;
+  }
+}
+
+@media (max-width: 400px) {
+  .location-hours {
+    max-width: 380px;
+    padding: 0.5rem 0.6rem;
+  }
+
+  .section-title {
+    font-size: 12.5px;
+  }
+  .hour-row {
+    font-size: 12px;
+    padding-inline-start: 18px;
+  }
+  .info-row strong {
+    font-size: 12px;
+  }
+  .info-row span p,
+  .info-row a {
+    font-size: 11px;
+  }
+  .icon-location {
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width: 375px) {
+  .location-hours {
+    max-width: 350px;
+    padding: 0.45rem 0.55rem;
+  }
+  .hour-row {
+    font-size: 10px;
+  }
+  .info-row strong {
+    font-size: 11px;
+  }
+  .info-row span p,
+  .info-row a {
+    font-size: 10.5px;
+  }
+
+  .icon-location {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 320px) {
+  .location-hours {
+    max-width: 300px;
+    padding: 0.4rem 0.5rem;
+  }
+
+  .section-title {
+    font-size: 12px;
+  }
+
+  .info-row strong {
+    font-size: 10px;
+  }
+
+  .hour-row {
+    font-size: 10px;
+    padding-inline-start: 18px;
+  }
+  .info-row span p,
+  .info-row a {
+    font-size: 10px;
+  }
+  .icon-location {
+    font-size: 12px;
+  }
+}

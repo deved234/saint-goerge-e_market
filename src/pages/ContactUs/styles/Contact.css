@@ -1,0 +1,168 @@
+.contact-content {
+  margin: 3rem auto;
+  padding: 2rem;
+  
+}
+
+/* =====================
+   DIRECTION
+===================== */
+.contact-page.ltr-contact-page {
+  direction: ltr;
+  text-align: left;
+}
+
+.contact-page.rtl-contact-page {
+  direction: rtl;
+  text-align: right;
+}
+
+/* =====================
+   TABS
+===================== */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  margin-inline-start: 2rem;
+  padding-inline-start: 2rem;
+}
+
+.tabs button {
+  padding: 6px 14px;
+  font-size: 15px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  color: #e53935;
+  white-space: nowrap;
+}
+
+.tabs button.active {
+  background: #e53935;
+  color: #fff;
+  border-color: #e53935;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+
+
+
+
+/* 1024px */
+@media (max-width: 1024px) {
+ .contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 6px;
+  }
+}
+/* 991px */
+@media (max-width: 991px) {
+.contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 6px;
+  }
+  .tabs button {
+    padding: 4px 10px;
+    font-size: 13px;
+  }
+}
+
+/* 768px */
+@media (max-width: 768px) {
+.contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 6px;
+  }
+  .tabs button {
+    padding: 4px 10px;
+    font-size: 13px;
+  }
+}
+
+
+/* 500px */
+@media (max-width: 500px) {
+ .contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 6px;
+  }
+  .tabs button {
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+}
+/* 425px */
+@media (max-width: 425px) {
+  .contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 6px;
+  }
+  .tabs button {
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+}
+
+/* 375px */
+@media (max-width: 375px) {
+  .contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 4px;
+  }
+  .tabs button {
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+}
+/* صغيرة جدًا 320px */
+@media (max-width: 320px) {
+  .contact-content {
+    padding: 1rem;
+    margin: 2rem auto;
+  }
+  .tabs {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    gap: 4px;
+  }
+  .tabs button {
+    padding: 4px 10px;
+    font-size: 10px;
+  }
+}
